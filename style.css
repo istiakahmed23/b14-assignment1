@@ -135,3 +135,120 @@ nav ul li a{
     color: #575757;
     margin: 10px 0px;
 }
+
+/* Pricing section */
+.pricingTitle{
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 40px;
+}
+.pricingTitle h2{
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-size: 48px;
+    color: #0D1B2A;
+    margin-bottom: 10px;
+}
+.pricingTitle p{
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color: #0D1B2A;
+    margin-bottom: 20px;
+}
+.pricingCard{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 20px 35px;
+
+}
+
+.card{
+
+    /* width:320px; */
+    padding:30px;
+    border-radius:15px;
+    border:1px solid #ddd;
+    background:white;
+}
+.firstCard span{
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-size: 13px;
+    color: #888888;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.firstCard h2{
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+    color: #0D1B2A;
+    padding-top: 10px;
+    padding-bottom: 5px;
+}
+.firstCard p{
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 13px;
+    color: #888888;
+    padding-bottom: 15px;
+}
+.firstCard ul{
+    margin-top:10px;
+    margin-bottom: 20px;
+}
+.firstCard ul li{
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    color: #333333;
+    padding-bottom: 10px;
+}
+.firstCard ul li::marker{
+    color: #2563EB;
+}
+.planBtn{
+    width: 100%;
+    background: #fff;
+    border: 1px solid #2563EB;
+    border-radius: 8px;
+    padding: 10px 50px;
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    text-align: center;
+    color: #2563EB;
+}
+
+.proCard{
+    background-color: #0D1B2A;
+}
+.proCard span{
+    
+    color: #2563EB;
+}
+.proCard h2{
+    color: #FFFFFF;
+}
+.proCard p{
+    color: #FFFFFF;
+}
+.proCard ul li{
+    color: #FFFFFF;
+}
+.pro-btn{
+    background: #1D4ED8 !important;
+    border: none;
+    color: #FFFFFF;
+
+}
+.team-btn{
+    background: #fff;
+    border: none;
+    color: #0D1B2A;
+    border: 1px solid #0D1B2A;
+    border-radius: 8px;
+
+}
