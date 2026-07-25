@@ -53,7 +53,7 @@ nav ul li a{
 }
 /* banner section */
 .bannerSec{
-    background: url(./assets/banner.jpg);
+    background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.7)), url(./assets/bannerTwo.jpg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -81,4 +81,5 @@ nav ul li a{
 .bannerContent .btnTwo{
     margin-top: 20px;
     margin-bottom: 25px;
+    padding: 15px 30px !important;
 }
